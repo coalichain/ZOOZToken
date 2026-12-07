@@ -1,3 +1,5 @@
+This project has moved to https://github.com/ZOOZ-protocol
+
 # ZOOZ Token SmartContract
 
 ZooZ Token is the Coalichain Blockchain's native Token that powers the new & independent POI (Proof of Influence) Blockchain protocol, allowing to vote, take collaborative decisions or buy P2P services, securely through the Coali App and Marketplace.
